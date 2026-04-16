@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* <weight>: Use a value from 100 to 900
+ <uniquifier>: Use a unique and descriptive class name 
+  {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100; } */
+
+body {
+    
+font-family: "Roboto", sans-serif;
+font-optical-sizing: auto;
+font-weight: 400;
+font-style: normal;
+font-variation-settings: "wdth" 100;    
+font-size: 17px;
+line-height: 1.6;
+   
+}
+
+header{
+    background-color: #f0fff0;
+}
+.navbar-nav{
+    --bs-nav-link-color: Black !important;
+    font-size: 20px;
+    font-weight: 500;
+}
+.nav-item:hover{
+background-color: #21b271;
+border-radius: 20px;
+transition: all 0.4s ease-in;
+}
+
+.nav-item:hover a{
+    color: white !important;
+}
+
+.nav-item:last-child .nav-link{
+    background-color: #21b271;
+    border-radius: 20px;
+    color: white;
+    padding: 8px 15px;
+}
+
+.logo-pic{
+    display: block;
+    height: 90px;
+    width: 90px;
+}
+
+.heading-text{
+    font-size: 60px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    color: black;
+}
+.heading-text span{
+    color: #21b573;
+    
+}
+.get-btn{
+    text-decoration: none;
+    color: white;
+    background-color: #21b573;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: 2px solid #21b573;
+}
+.get-btn:hover{
+    border: 2px solid #21b573;
+    background-color: rgba(102, 51, 153, 0);
+    color: black;
+    transition: all 0.4s ease-in;
+}
+.card{
+    border: none;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 5px;
+}
+.card:hover{
+    box-shadow: rgba(99, 99, 99, 0.432) 0px 2px 8px 0px;
+    transition: all 0.4s ease;
+}
+.slider-image{
+    height: 150px;
+    width: 150px;
+    display: block;
+    margin: auto;
+}
+
+.course-logo{
+    max-width: 20px;
+    max-height: 20px;
+}
+
+footer{
+    background-color: #171717;
+    color: white;
+}
+.list-ctrl li a{    
+    color: white;
+    font-weight: 300;
+    text-align: center;
+    margin: auto;
+    text-decoration: none;
+}
